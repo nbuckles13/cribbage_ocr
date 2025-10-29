@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cribbage OCR</string>
+    <string name="camera_permission_required">Camera permission is required to detect cards</string>
+    <string name="camera_permission_denied">Camera permission denied</string>
+    <string name="start_game">Start Game</string>
+    <string name="pause_detection">Pause</string>
+    <string name="resume_detection">Resume</string>
+    <string name="reset_game">Reset Game</string>
+    <string name="player_score">Player %1$d: %2$d</string>
+    <string name="cards_played">Cards Played</string>
+    <string name="current_count">Count: %1$d</string>
+    <string name="last_action">Last Action: %1$s</string>
+</resources>
